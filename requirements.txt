@@ -1,0 +1,11 @@
+# Runtime dependencies (what the Docker image installs).
+# torch is installed separately from the CPU-only index (see Dockerfile / README)
+# to avoid pulling multi-GB CUDA wheels.
+sentence-transformers>=5.0
+faiss-cpu>=1.9
+numpy
+fastapi>=0.115
+uvicorn[standard]>=0.30
+gradio>=5.0
+anthropic>=2.0
+python-dotenv>=1.0

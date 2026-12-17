@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit. Copy .env.example to .env instead.
+.env
+*.pem
+*-key.json
+gcp-*.json
+
+# Data and build artifacts (rebuildable). The small pinned snapshot in
+# data/snapshot/ IS committed on purpose, so evals are reproducible.
+data/raw/
+artifacts/
+
+# Experiment tracking (local). Commit screenshots / the results table instead.
+mlruns/
+mlflow.db
+mlartifacts/
+evals/results/

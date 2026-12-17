@@ -1,0 +1,37 @@
+{"id": "a01", "question": "Why were some 2021 Chevy Tahoes and GMC Yukons recalled for their brake system calibration?", "expected_ids": ["21V579000"], "should_refuse": false}
+{"id": "a02", "question": "What is wrong with the shock absorbers on the 2024 Toyota Tacoma Hybrid?", "expected_ids": ["26V514000"], "should_refuse": false}
+{"id": "a03", "question": "Is there a recall for taillights on the GMC Hummer EV?", "expected_ids": ["22V141000"], "should_refuse": false}
+{"id": "a04", "question": "What recall affects the body control module on the Ford Bronco Sport and Ford Maverick?", "expected_ids": ["24V267000"], "should_refuse": false}
+{"id": "a05", "question": "What is the risk with the door striker bolts on the 2018 Ford Edge?", "expected_ids": ["18V612000"], "should_refuse": false}
+{"id": "a06", "question": "Which Chevrolet medium-duty trucks can leak brake fluid from the brake pressure sensor?", "expected_ids": ["23V266000", "25V390000"], "should_refuse": false}
+{"id": "a07", "question": "Were the rear brake linings on 2021-2022 Ford Escape vehicles recalled?", "expected_ids": ["21V922000"], "should_refuse": false}
+{"id": "a08", "question": "Ford Explorer rear axle mounting bolt fracture: which model years are affected and what is the fix?", "expected_ids": ["23V675000"], "should_refuse": false}
+{"id": "a09", "question": "Did GM recall the Chevrolet Malibu because the rearview camera image can be blank or distorted?", "expected_ids": ["26V212000"], "should_refuse": false}
+{"id": "a10", "question": "What is the fuel filler pipe problem on the 2019 Toyota Camry Hybrid?", "expected_ids": ["19V097000"], "should_refuse": false}
+{"id": "a11", "question": "Why are Mustang Mach-E high voltage battery contactors being recalled?", "expected_ids": ["22V412000", "23V687000", "25V130000", "25V441000"], "should_refuse": false}
+{"id": "a12", "question": "Can the clutch fracture on a Ford Focus with the 1.0L engine and manual transmission?", "expected_ids": ["18V845000"], "should_refuse": false}
+{"id": "a13", "question": "Is there a recall for weak welds on the rear seat head restraint bracket in the 2019 Chevrolet Equinox?", "expected_ids": ["19V184000"], "should_refuse": false}
+{"id": "a14", "question": "Why can the rear camera display fail on Honda Odyssey, Pilot and Passport models?", "expected_ids": ["23V431000"], "should_refuse": false}
+{"id": "a15", "question": "What happens if the canister purge valve fails on a 2018 Ford Focus with a 2.0L engine?", "expected_ids": ["18V735000", "26V369000"], "should_refuse": false}
+{"id": "a16", "question": "Can the front brake hoses rupture on the 2018 Ford Edge?", "expected_ids": ["20V469000"], "should_refuse": false}
+{"id": "a17", "question": "Which GM vehicles had windshields installed without proper urethane?", "expected_ids": ["23V681000"], "should_refuse": false}
+{"id": "a18", "question": "What is the steering problem with the intermediate steering shaft bolt on the Ford F-59?", "expected_ids": ["22V145000"], "should_refuse": false}
+{"id": "a19", "question": "Is there a recall on the 2020 Chevrolet Corvette front trunk release button?", "expected_ids": ["20V461000"], "should_refuse": false}
+{"id": "a20", "question": "Why were 2020 Buick Enclave and Chevrolet Traverse vehicles recalled for the frame rail?", "expected_ids": ["19V643000"], "should_refuse": false}
+{"id": "a21", "question": "What is the DC-DC converter problem on the Toyota RAV4 Prime and what should owners do?", "expected_ids": ["23V478000"], "should_refuse": false}
+{"id": "a22", "question": "Why are Tesla Cybertruck front parking lights being recalled?", "expected_ids": ["25V699000"], "should_refuse": false}
+{"id": "a23", "question": "Is the front passenger seat belt on the 2019 Ford Ranger SuperCab assembled correctly?", "expected_ids": ["19V518000"], "should_refuse": false}
+{"id": "a24", "question": "Why does the Tesla infotainment CPU lag or restart during fast charging?", "expected_ids": ["22V296000"], "should_refuse": false}
+{"id": "a25", "question": "Were brake line fittings on Toyota Sienna wheelchair conversion vans recalled?", "expected_ids": ["19V410000"], "should_refuse": false}
+{"id": "a26", "question": "What is the seat belt tension sensor issue on the Toyota Land Cruiser?", "expected_ids": ["18V887000"], "should_refuse": false}
+{"id": "a27", "question": "Is the forward-facing camera misaligned on the 2022 Ford Mustang?", "expected_ids": ["22V334000"], "should_refuse": false}
+{"id": "a28", "question": "Why does the load capacity label on the 2018-2019 Toyota Tundra overstate the weight?", "expected_ids": ["18V711000"], "should_refuse": false}
+{"id": "a29", "question": "What heat protection problem affects 2021 Ford F-650 and F-750 trucks with the 7.3L engine?", "expected_ids": ["20V413000"], "should_refuse": false}
+{"id": "a30", "question": "Which Ford vehicles were recalled for an inadequate amount of rear axle lubricant?", "expected_ids": ["21V202000", "24V102000"], "should_refuse": false}
+{"id": "r01", "question": "What recalls affected the 2015 Ford F-150?", "expected_ids": [], "should_refuse": true, "note": "Model year outside the 2018-2024 corpus."}
+{"id": "r02", "question": "Are there any recalls on the 2021 Hyundai Tucson?", "expected_ids": [], "should_refuse": true, "note": "Make not in the corpus."}
+{"id": "r03", "question": "What is the best SUV to buy for a family of five?", "expected_ids": [], "should_refuse": true, "note": "Out of domain: buying advice."}
+{"id": "r04", "question": "How do I reset the tire pressure warning light on my car?", "expected_ids": [], "should_refuse": true, "note": "Out of domain: how-to, not a recall."}
+{"id": "r05", "question": "What recalls will GM announce next year?", "expected_ids": [], "should_refuse": true, "note": "Speculative; records cannot answer."}
+{"id": "r06", "question": "Who won the 2022 FIFA World Cup?", "expected_ids": [], "should_refuse": true, "note": "Completely out of domain."}
+{"id": "r07", "question": "What was the recall on the 2023 Tesla Cybertruck?", "expected_ids": [], "should_refuse": true, "note": "Trap: no 2023 model-year Cybertruck exists in the records."}

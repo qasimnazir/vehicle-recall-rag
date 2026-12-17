@@ -1,0 +1,23 @@
+{
+  "tolerance": 0.02,
+  "config": {
+    "makes": "('CHEVROLET', 'GMC', 'BUICK', 'CADILLAC', 'FORD', 'TOYOTA', 'HONDA', 'TESLA')",
+    "year_min": 2018,
+    "year_max": 2024,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 6,
+    "min_score": 0.42,
+    "llm_provider": "extractive",
+    "llm_model": "claude-opus-5-5"
+  },
+  "metrics": {
+    "hit_at_k": 1.0,
+    "recall_at_k": 0.9833,
+    "mrr": 0.8944,
+    "answer_rate": 1.0,
+    "citation_hit_rate": 1.0,
+    "unsupported_citation_rate": 0.0,
+    "faithfulness_overlap": 0.9945,
+    "refusal_accuracy": 0.5714
+  }
+}
