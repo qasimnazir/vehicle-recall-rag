@@ -4,8 +4,8 @@ Ask a question about U.S. vehicle safety recalls, get an answer grounded in publ
 records with the recall IDs cited, or a refusal when the records don't support an answer. Every change
 is scored against a golden question set, tracked in MLflow and gated in CI.
 
-> Status: **scaffold**. The pipeline, guardrails, eval harness, Docker image and CI are in place and run
-> locally with the offline backend. See [Your checklist](#your-checklist) for what's left.
+> Work in progress: the pipeline, guardrails, eval harness, Docker image and CI run end to end with the
+> offline backend. Claude-backed results and the cloud deployment are next (see [Roadmap](#roadmap)).
 
 ## Architecture
 
@@ -147,7 +147,7 @@ _Fill in from your own runs (MLflow screenshot + this table)._
 
 **Winner and why:** _TODO_
 
-## Limitations (be upfront about these)
+## Limitations
 * The golden set is small, and its questions were written while looking at the records, so retrieval
   scores are optimistic. Harder paraphrases and multi-recall questions would lower them.
 * `faithfulness_overlap` rewards copying words and can't judge meaning. Treat it as a smoke alarm; use
@@ -158,31 +158,22 @@ _Fill in from your own runs (MLflow screenshot + this table)._
 * One document per recall: long recalls get truncated by the embedding model (MiniLM reads ~256 tokens).
 * Corpus: 8 makes, model years 2018–2024. Not legal or safety advice; check nhtsa.gov/recalls by VIN.
 
-## Your checklist
-Steps that need your accounts, keys or judgment. Everything else is done.
-
-- [ ] **Create the GitHub repo and push** (the GitHub CLI isn't installed on this machine). Create an
-      empty public repo named `vehicle-recall-rag` at https://github.com/new (no README, no license), then:
-      `git remote add origin https://github.com/<you>/vehicle-recall-rag.git` and `git push -u origin main`.
-- [ ] **Watch the first CI run** on GitHub (Actions tab). The Docker build job is the first real test of
-      the Dockerfile, since Docker isn't installed on this machine.
-- [ ] **Make the golden set yours:** read every question in `evals/golden.jsonl`, rewrite some in your own
-      words, add 5-10 harder ones (paraphrases, multi-recall, model-name questions), then re-run evals and
-      `--write-baseline`.
-- [ ] **Claude access:** `ant auth login` (or create an API key in the Claude Console), set
-      `LLM_PROVIDER=anthropic`, try 10 questions by hand in the UI, then run
-      `python -m evals.run_evals --judge`.
-- [ ] **Compare two configurations** (MiniLM vs bge-small, or k=6 vs k=8), screenshot MLflow, fill in the
-      Results table and the winner.
-- [ ] **Tune `MIN_SCORE`** per embedding model using the eval's refusal accuracy vs answer rate.
-- [ ] **Deploy** to Cloud Run or Azure Container Apps: follow [docs/DEPLOY.md](docs/DEPLOY.md). Budget
-      alert first. Add the URL below.
-- [ ] Optional: add `ANTHROPIC_API_KEY` as a GitHub Actions secret and run the workflow by hand with
-      "llm_eval" ticked.
-- [ ] Stretch: small NetworkX graph (make/model → component → recall) and one paragraph on what it added.
+## Roadmap
+- [x] Ingest NHTSA subset, Hugging Face embeddings, FAISS index
+- [x] Grounded answers with recall-ID citations; refusal guardrails in code
+- [x] Golden-set evals tracked in MLflow; CI regression gate; Docker image
+- [ ] Harder golden questions (paraphrases, multi-recall, model-name questions)
+- [ ] Claude-backed eval run with LLM-as-judge faithfulness
+- [ ] Embedding model and top-k comparison, with `MIN_SCORE` tuned per model
+- [ ] Deploy to Cloud Run or Azure Container Apps ([docs/DEPLOY.md](docs/DEPLOY.md))
+- [ ] Model-name filters (e.g. "Silverado") in the query parser
+- [ ] Small knowledge graph (make/model → component → recall) to expand retrieval
 
 ## Demo
 _URL goes here after deploying._
 
 ## Data
 Public NHTSA recall data, see [data/README.md](data/README.md).
+
+## License
+MIT

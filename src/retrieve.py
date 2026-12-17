@@ -1,6 +1,6 @@
 """Retrieval: question -> (optional metadata filters) -> top-k recall records.
 
-Two ideas worth being able to explain in an interview:
+Two design choices:
 
 * Hybrid of semantic + structured search. Embeddings are good at "brake fluid
   leak" ~ "loss of braking", but bad at exact facts like "2021" or "GMC". So we
